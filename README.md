@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Sobaan%20Najmi&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Deep%20Learning%20%E2%80%A2%20Model%20Fine-Tuning%20%E2%80%A2%20ML%20%26%20AI%20Engineering%20%E2%80%A2%20Automation&descAlignY=60&descSize=17" alt="Sobaan Najmi banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Sobaan%20Najmi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Deep%20Learning%20%E2%80%A2%20Fine-Tuning%20%E2%80%A2%20ML%20and%20AI%20Engineering%20%E2%80%A2%20Automation&descAlignY=58&descSize=17" alt="Sobaan Najmi banner" width="100%"/>
 
 <a href="https://github.com/Sobaan567">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=700&height=45&lines=Training+deep+learning+models+%F0%9F%A7%A0;Fine-tuning+models+for+real+tasks+%F0%9F%8E%AF;Automating+the+boring+stuff+%E2%9A%99%EF%B8%8F;Building+smart+solutions+with+code+%F0%9F%9A%80" alt="Typing animation" />
