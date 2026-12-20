@@ -1,40 +1,46 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-sm.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-light-sm.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Sobaan Najmi, computer engineer building AI that shows its evidence.">
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.jpg">
+  <img src="assets/header.jpg" width="100%" alt="Syed Sobaan Najmi, computer engineer, AI and machine learning">
 </picture>
 
-I work on deep learning, model fine-tuning and automation, and I like taking a model all the way to something people can open and use. Lately that means retrieval systems, LLM tools that check their own output, and the full-stack apps around them.
+<br>
 
-**[Portfolio](https://portfolio-tau-two-itrp6tf9hg.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/syed-sobaan-najmi/)** &nbsp;·&nbsp; **[Hugging Face](https://huggingface.co/Sobaan567)** &nbsp;·&nbsp; **[Kaggle](https://www.kaggle.com/sobaannajmi)**
+I work on deep learning, model fine-tuning and automation. Most of what I build ends up as a web app with a model behind it.
 
-## Projects
+[Portfolio](https://portfolio-tau-two-itrp6tf9hg.vercel.app) / [LinkedIn](https://www.linkedin.com/in/syed-sobaan-najmi/) / [Hugging Face](https://huggingface.co/Sobaan567) / [Kaggle](https://www.kaggle.com/sobaannajmi)
 
-<p align="center">
-<a href="https://github.com/Sobaan567/LLM-HALLUCINATION-DETECTION"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hallucination-dark.svg"><img src="assets/hallucination-light.svg" width="418" alt="Hallucination Detector: checks AI answers and code against real sources, fully offline"></picture></a>
-<a href="https://github.com/Sobaan567/PSX-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/psx-dark.svg"><img src="assets/psx-light.svg" width="418" alt="PSX AI: live Pakistan Stock Exchange data, forecasts and backtesting"></picture></a>
-<a href="https://github.com/Sobaan567/RPL_SIMULATOR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rpl-dark.svg"><img src="assets/rpl-light.svg" width="418" alt="RPL Simulator: watch an IoT network build routes, lose energy and repair itself"></picture></a>
-<a href="https://github.com/Sobaan567/RAGIFY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ragify-dark.svg"><img src="assets/ragify-light.svg" width="418" alt="RAGIFY: ask an Oracle database a question, get checked SQL and results"></picture></a>
-<a href="https://github.com/Sobaan567/TrafficManagementSystem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/traffic-dark.svg"><img src="assets/traffic-light.svg" width="418" alt="Traffic Management: challans, appeals and live maps for citizens, officers and admins"></picture></a>
-<a href="https://github.com/Sobaan567/AIR_DRAWING"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/air-dark.svg"><img src="assets/air-light.svg" width="418" alt="Air Drawing: draw on screen by moving your hand in front of a webcam"></picture></a>
-</p>
+<br>
 
-Two of these run in your browser: **[try PSX AI](https://psx-ai-1jb1.vercel.app)** or **[try the RPL Simulator](https://rpl-simulator.vercel.app)**.
+### [LLM Hallucination Detector](https://github.com/Sobaan567/LLM-HALLUCINATION-DETECTION)
 
-## What I build with
+AI assistants invent Python packages and get facts wrong with complete confidence. This checks an answer against PyPI, the standard library, documents you trust and a Docker sandbox, then marks each claim as supported, contradicted or unverified. It runs on your own machine with Ollama, Qdrant and LangGraph.
 
-<table>
-  <tr><td><b>Models</b></td><td>PyTorch, Hugging Face, scikit-learn, MediaPipe, OpenCV</td></tr>
-  <tr><td><b>LLMs and retrieval</b></td><td>LangChain, LangGraph, Ollama, Gemini, Qdrant, FAISS</td></tr>
-  <tr><td><b>Apps and automation</b></td><td>FastAPI, Node.js, React, Docker, GitHub Actions, Vercel</td></tr>
-  <tr><td><b>Data</b></td><td>SQL Server, Oracle, MySQL, MongoDB, Firebase, pandas, NumPy</td></tr>
-  <tr><td><b>Languages</b></td><td>Python, JavaScript, C++, C, PHP, SQL</td></tr>
-</table>
+<a href="https://github.com/Sobaan567/LLM-HALLUCINATION-DETECTION"><img src="assets/hallucination-detector.jpg" width="100%" alt="The detector flagging an import of a package that does not exist"></a>
 
-## This year on GitHub
+### [RPL Simulator](https://github.com/Sobaan567/RPL_SIMULATOR)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sobaan567/Sobaan567/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Sobaan567/Sobaan567/output/github-snake.svg" width="100%" alt="A snake eating its way through my contribution graph">
-</picture>
+RPL is the routing protocol low-power IoT sensors use to find a path home. Here the nodes join the tree, register their routes, then send data to the base station and get an acknowledgement back. You can also drain batteries and break nodes to watch the network repair itself. React and FastAPI. [Run it in your browser](https://rpl-simulator-ef1e.vercel.app).
+
+<a href="https://rpl-simulator-ef1e.vercel.app"><img src="assets/rpl-simulator.gif" width="100%" alt="Recording of the simulator building a network and sending packets"></a>
+
+### [PSX AI](https://github.com/Sobaan567/PSX-AI)
+
+Market data for the Pakistan Stock Exchange, with a screener, backtesting and short-term forecasts. The forecast looks for past days that resemble today and blends them with regression and technical indicators. React and FastAPI. [Open the dashboard](https://psx-ai-1jb1.vercel.app).
+
+<a href="https://psx-ai-1jb1.vercel.app"><img src="assets/psx-ai.jpg" width="100%" alt="PSX AI market dashboard"></a>
+
+### [Traffic Management System](https://github.com/Sobaan567/TrafficManagementSystem)
+
+Citizens look up and pay challans or file an appeal, officers issue them and report road conditions, and admins oversee both. React, Node.js and SQL Server, with Google Maps for live traffic.
+
+<a href="https://github.com/Sobaan567/TrafficManagementSystem"><img src="assets/traffic-management.jpg" width="100%" alt="Traffic Management System public dashboard"></a>
+
+### Also
+
+- [RAGIFY](https://github.com/Sobaan567/RAGIFY) answers questions about an Oracle database by writing the SQL, checking that it is safe and running it.
+- [Air Drawing](https://github.com/Sobaan567/AIR_DRAWING) lets you draw on screen with your finger, using a webcam and MediaPipe.
+- [House Price Prediction](https://github.com/Sobaan567/House_Price_Prediction) compares linear regression with a random forest in scikit-learn.
+
+<br>
+
+I mostly write Python and JavaScript, and some C++, C and PHP. For models I use PyTorch, Hugging Face and scikit-learn. For everything around them: LangChain, FastAPI, React, Node.js, Docker, SQL Server, Oracle, MySQL and MongoDB.
